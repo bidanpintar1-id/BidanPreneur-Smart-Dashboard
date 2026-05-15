@@ -1,0 +1,135 @@
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  .dash { padding: 1.5rem 0; font-size: 14px; }
+  .dash-header { text-align: center; margin-bottom: 1.5rem; }
+  .dash-header h2 { font-size: 20px; font-weight: 500; color: var(--color-text-primary); }
+  .dash-header p { font-size: 13px; color: var(--color-text-secondary); margin-top: 4px; }
+  .section-label { font-size: 12px; font-weight: 500; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.06em; margin: 1.5rem 0 0.75rem; }
+  .bmc-outer { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 8px; }
+  .bmc-box { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-md); padding: 10px 12px; display: flex; flex-direction: column; }
+  .bmc-box.span2 { grid-row: span 2; }
+  .bmc-box h3 { font-size: 11px; font-weight: 500; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px; padding-bottom: 6px; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .bmc-box .hint { font-size: 11px; color: var(--color-text-tertiary); margin-bottom: 6px; line-height: 1.4; }
+  .bmc-box textarea { flex: 1; background: transparent; border: none; outline: none; resize: none; font-size: 12px; color: var(--color-text-primary); font-family: var(--font-sans); line-height: 1.5; min-height: 60px; width: 100%; }
+  .bmc-box textarea::placeholder { color: var(--color-text-tertiary); }
+  .bmc-bottom { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 8px; margin-top: 8px; }
+  .swot-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+  .swot-box { border-radius: var(--border-radius-md); padding: 12px; display: flex; flex-direction: column; gap: 6px; }
+  .swot-box.s { background: #EAF3DE; border: 0.5px solid #97C459; }
+  .swot-box.w { background: #FCEBEB; border: 0.5px solid #F09595; }
+  .swot-box.o { background: #E6F1FB; border: 0.5px solid #85B7EB; }
+  .swot-box.t { background: #FAEEDA; border: 0.5px solid #FAC775; }
+  .swot-box label { font-size: 11px; font-weight: 500; letter-spacing: 0.04em; }
+  .swot-box.s label { color: #3B6D11; }
+  .swot-box.w label { color: #A32D2D; }
+  .swot-box.o label { color: #185FA5; }
+  .swot-box.t label { color: #854F0B; }
+  .swot-box textarea { background: transparent; border: none; outline: none; resize: none; font-size: 12px; line-height: 1.5; min-height: 80px; font-family: var(--font-sans); width: 100%; }
+  .swot-box.s textarea { color: #27500A; }
+  .swot-box.w textarea { color: #791F1F; }
+  .swot-box.o textarea { color: #0C447C; }
+  .swot-box.t textarea { color: #633806; }
+  .swot-box textarea::placeholder { opacity: 0.55; }
+  .btn-row { display: flex; gap: 8px; margin-top: 1rem; }
+  .btn-action { flex: 1; padding: 10px; border-radius: var(--border-radius-md); border: 0.5px solid var(--color-border-secondary); background: var(--color-background-secondary); color: var(--color-text-primary); font-size: 13px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; }
+  .btn-action:hover { background: var(--color-background-tertiary); }
+  .btn-primary { background: #3B6D11; color: white; border-color: #3B6D11; }
+  .btn-primary:hover { background: #27500A; }
+  @media (prefers-color-scheme: dark) {
+    .swot-box.s { background: #173404; border-color: #3B6D11; }
+    .swot-box.w { background: #501313; border-color: #A32D2D; }
+    .swot-box.o { background: #042C53; border-color: #185FA5; }
+    .swot-box.t { background: #412402; border-color: #854F0B; }
+    .swot-box.s label, .swot-box.s textarea { color: #C0DD97; }
+    .swot-box.w label, .swot-box.w textarea { color: #F7C1C1; }
+    .swot-box.o label, .swot-box.o textarea { color: #B5D4F4; }
+    .swot-box.t label, .swot-box.t textarea { color: #FAC775; }
+  }
+</style>
+<h2 class="sr-only">BidanPreneur Smart Dashboard – Business Model Canvas dan Analisis SWOT</h2>
+<div class="dash">
+  <div class="dash-header">
+    <h2>BidanPreneur Smart Dashboard</h2>
+    <p>Perencanaan Strategis PMB Modern — BMC & SWOT</p>
+  </div>
+
+  <div class="section-label">Business Model Canvas</div>
+
+  <div class="bmc-outer">
+    <div class="bmc-box span2">
+      <h3><i class="ti ti-users" aria-hidden="true"></i> Key Partners</h3>
+      <div class="hint">Mitra utama: Puskesmas, Dokter Obgyn, Supplier</div>
+      <textarea placeholder="Tulis di sini..."></textarea>
+    </div>
+    <div class="bmc-box">
+      <h3><i class="ti ti-list-check" aria-hidden="true"></i> Key Activities</h3>
+      <div class="hint">Pelayanan, Promosi, Google Business Profile</div>
+      <textarea placeholder="Tulis di sini..."></textarea>
+    </div>
+    <div class="bmc-box span2">
+      <h3><i class="ti ti-star" aria-hidden="true"></i> Value Propositions</h3>
+      <div class="hint">Keunggulan: Yoga, Massage, Homecare</div>
+      <textarea placeholder="Tulis di sini..."></textarea>
+    </div>
+    <div class="bmc-box">
+      <h3><i class="ti ti-heart" aria-hidden="true"></i> Customer Relationships</h3>
+      <div class="hint">Reminder WA, Komunitas Ibu</div>
+      <textarea placeholder="Tulis di sini..."></textarea>
+    </div>
+    <div class="bmc-box span2">
+      <h3><i class="ti ti-target" aria-hidden="true"></i> Customer Segments</h3>
+      <div class="hint">Ibu Hamil, Nifas, Balita</div>
+      <textarea placeholder="Tulis di sini..."></textarea>
+    </div>
+    <div class="bmc-box">
+      <h3><i class="ti ti-tool" aria-hidden="true"></i> Key Resources</h3>
+      <div class="hint">STR, Alat Medis, Skill Khusus</div>
+      <textarea placeholder="Tulis di sini..."></textarea>
+    </div>
+    <div class="bmc-box">
+      <h3><i class="ti ti-broadcast" aria-hidden="true"></i> Channels</h3>
+      <div class="hint">Google Business, Instagram</div>
+      <textarea placeholder="Tulis di sini..."></textarea>
+    </div>
+  </div>
+
+  <div class="bmc-bottom">
+    <div class="bmc-box">
+      <h3><i class="ti ti-receipt" aria-hidden="true"></i> Cost Structure</h3>
+      <div class="hint">BHP, Transportasi, Listrik, Gaji</div>
+      <textarea placeholder="Tulis di sini..."></textarea>
+    </div>
+    <div class="bmc-box">
+      <h3><i class="ti ti-cash" aria-hidden="true"></i> Revenue Streams</h3>
+      <div class="hint">Jasa Tindakan, Produk Digital</div>
+      <textarea placeholder="Tulis di sini..."></textarea>
+    </div>
+  </div>
+
+  <div class="section-label" style="margin-top: 1.5rem;">Analisis SWOT</div>
+
+  <div class="swot-grid">
+    <div class="swot-box s">
+      <label>STRENGTHS — Kekuatan</label>
+      <textarea placeholder="Contoh: STR aktif, sertifikat yoga, pengalaman homecare..."></textarea>
+    </div>
+    <div class="swot-box w">
+      <label>WEAKNESSES — Kelemahan</label>
+      <textarea placeholder="Contoh: Kurang asisten, modal terbatas, jam terbatas..."></textarea>
+    </div>
+    <div class="swot-box o">
+      <label>OPPORTUNITIES — Peluang</label>
+      <textarea placeholder="Contoh: Perumahan baru, belum ada pesaing dekat..."></textarea>
+    </div>
+    <div class="swot-box t">
+      <label>THREATS — Ancaman</label>
+      <textarea placeholder="Contoh: Praktik ilegal sekitar, perubahan regulasi..."></textarea>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn-action" onclick="sendPrompt('Bantu saya analisis Business Model Canvas dan SWOT yang sudah saya isi untuk PMB saya')">Analisis dengan AI ↗</button>
+    <button class="btn-action btn-primary" onclick="window.print()"><i class="ti ti-printer" aria-hidden="true"></i> Cetak / Simpan PDF</button>
+  </div>
+</div>
